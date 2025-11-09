@@ -29,3 +29,9 @@ Start Database: Run XAMPP and ensure the MySQL service is active.
 Connector Setup: Download the mysql-connector-java-8.0.33.jar and add it to the project's library/classpath in your Java IDE (e.g., NetBeans, Eclipse).
 
 Database: Create the necessary tables (e.g., users, chat_history) in your MySQL database.
+
+Run:
+
+Server: Run the main Java Server class first.
+
+Client: Run multiple instances of the Client application to establish a multi-user environment.
